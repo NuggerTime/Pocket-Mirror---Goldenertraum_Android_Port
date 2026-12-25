@@ -1,4 +1,4 @@
-# Pocket-Mirror---Goldenertraum_Android_Port
+# Pocket-Mirror-Goldenertraum Android Port
 <p align="center">
   <img src="foto1.jpg" width="700" alt="Pocket Mirror - GoldenerTraum" />
 </p>
